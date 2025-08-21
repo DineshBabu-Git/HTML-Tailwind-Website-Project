@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML & Tailwind CSS Task</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: {
+              'xs': '475px',
+            },
+            fontFamily: {
+              'righteous': ['Righteous', 'sans-serif'],
+              'rowdies': ['Rowdies', 'sans-serif'],
+              'saira': ['Saira', 'sans-serif'],
+            },
+            backgroundImage: {
+              'gradient-primary': 'linear-gradient(to right, #4A16BD, #04016C)',
+              'gradient-secondary': 'linear-gradient(to right, #931BBD, #477AE3)',
+              'gradient-section': 'linear-gradient(180deg, #320ac8, #963de1)',
+            }
+          }
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Rowdies:wght@300;400;700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link href="tailwind.css" rel="stylesheet" />
+    
+  </head>
+  <body class="min-h-screen text-white antialiased subpixel-antialiased">
+    
+      <header class="bg-white/5 top-0 shadow-sm z-50">
+      <div class="container max-w-7xl mx-auto py-3 sm:py-3 lg:py-3">
+        <div class="grid grid-flow-col items-center">
+          <a href="#" class="flex gap-2 w-1/2 md:w-auto"><img src="images/askmeidentity_logo1.png" class="w-[150px]"/></a>
+          
+          <div class="md:hidden">
+            <button type="button" class="text-black focus:outline-none" id="mobile-menu-button">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+              </svg>
+            </button>
+          </div>
+
+          <nav class="hidden md:flex justify-end gap-8 text-black text-md righteous-regular w-full md:w-auto mt-4 md:mt-0" id="main-nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Courses</a>
+            <a href="#">Contact</a>
+          </nav>
+
+          <div class="flex justify-end items-center gap-5">
+            <a href="#"><img src="icons/cart_icon.png" class="h-5 w-5"/>
+              <span class="absolute top-8 mx-2">
+                <img src="icons/cart_item_count.png" class="h-4 w-4"/></span></a>
+            <a href="#"><img src="icons/account_user.png" class="h-5 w-5"/></a>
+            <a href="#"><img src="icons/search_icon.png" class="h-5 w-5"/></a>
+          </div>
+
+          <div class="flex justify-end items-center gap-4 saira-regular">
+            <a href="#" class="text-black underline mx-6">Login</a>
+            <a href="#"
+              class="rounded-xl bg-linear-to-r from-blue-900 to-violet-500 text-white px-8 py-3 shadow/40 shadow-black/20 hover:bg-white/90">Signup</a>
+          </div>
+        </div>
+      </div>
+      </header>
+
+        <main class="relative bg-linear-to-r from-[#4A16BD] to-[#04016C]">
+      
+            <div class="container mx-auto max-w-7xl pt-10 righteous-regular lg:pt-10">
+              <section class="flex flex-col lg:flex-row items-center">
+                <div class="w-full lg:w-1/2 mb-10 lg:mb-0">
+                  <p class="text-sm tracking-[0.3em] text-[#d9d1ef]">SUCCESSFUL COACHES ARE VISIONARIES</p>
+                  <h1 class="text-7xl lg:text-7xl py-10">
+                    Good
+                    <span class="text-[#0E38CD]">coaching</span>
+                    is good teaching &<br />
+                    nothing else.
+                  </h1>
+                  <div class="mt-8 flex flex-wrap gap-4 text-sm tracking-[0.1em]">
+                    <a
+                      href="#"
+                      class="inline-flex items-center gap-2 rounded-xl px-5 py-3 shadow/40 shadow-black/20 text-white border-2"
+                      >View Courses</a>
+                    <a
+                      href="#"
+                      class="inline-flex items-center gap-2 text-white px-5 py-3"
+                      >Get Free Consultation</a>
+                  </div>
+                  
+                  <div
+                    class="mt-20 flex items-stretch rounded-md ring-1 ring-white/20 bg-white p-2 max-w-[400px]">
+                    <input
+                      type="text"
+                      placeholder="What do you want to learn today?"
+                      class="w-full bg-transparent px-4 py-3 placeholder-black/60 text-xs focus:outline-none bg-white"/>
+                    <button
+                      class="ml-1 inline-flex items-center justify-center gap-3 rounded-lg bg-linear-to-r from-blue-900 to-violet-800 text-white px-8 cursor-pointer text-xs"><img src="icons/search_icon_white.png"> Search</button>
+                  </div>
+                </div>
+                <div class="relative">
+                  <div class="absolute w-[250px] z-[2] p-4 text-xs">
+                    <p>
+                      <img src="icons/blue_border.png"/>
+                      <span class="absolute z-[2] bottom-4 left-15"
+                        >Shyam<br /><br />
+                        <span class="text-xs/5">In a coaching role, you ask the questions and rely more on
+                        your staff, who become the experts, to provide the information.</span><br /><br />
+                        <span class="text-blue-400 rowdies-light">4.9</span>
+                    </p>
+                  </div>
+
+                  <div class="relative flex justify-end w-150 h-162 left-40 top-0 bg-white rounded-full blur-[8em]"></div>
+                  <div class="absolute flex justify-end align-bottom mix-blend-darken z-[1] max-w-[450px] top-10 right-0">              
+                  <img src="images/brunette-woman-hugging-laptop.png" alt="image" />
+                  </div>
+                </div> 
+              </section>
+
+                <div class="relative flex justify-center left-0 top-25">
+                  <div class="absolute bottom-0"><img src="icons/arch_1.png"></div>
+                  <div class="absolute bottom-0"><img src="icons/arch_2.png"></div>
+                  <div class="absolute bottom-0"><img src="icons/arch_3.png"></div>
+                </div>
+
+            </div>           
+
+            <div class="relative mx-auto py-10 bg-linear-180 from-[#320ac8] to-[#963de1] border-t-1 z-[2]">
+              <div class="container mx-auto px-4">  
+              <div class="brand-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 items-center">
+              <div class="flex justify-center"><img src="images/spotify.png" class="max-w-[80px] md:max-w-[110px]"></div>
+              <div class="flex justify-center"><img src="images/amazon.png" class="max-w-[80px] md:max-w-[110px]"></div>
+              <div class="flex justify-center"><img src="images/spotify.png" class="max-w-[80px] md:max-w-[110px]"></div>
+              <div class="flex justify-center"><img src="images/cisco.png" class="max-w-[80px] md:max-w-[110px]"></div>
+              <div class="flex justify-center"><img src="images/logitech.png" class="max-w-[80px] md:max-w-[110px]"></div>
+              <div class="flex justify-center"><img src="images/amazon.png" class="max-w-[80px] md:max-w-[110px]"></div>
+              </div>
+            </div>
+            </div>
+
+            <div class="mx-auto py-10 bg-white">
+
+              <div class="container mx-auto max-w-7xl grid grid-rows-2 gap-4 py-20 text-center">                
+              <h2 class="text-black text-4xl md:text-3xl rowdies-semibold flex justify-center">Featured <span class="text-[#4883FF] px-3"> Course</span></h2>
+              <img src="icons/blue_circle.png" class="absolute left-40 max-w-[80px]">
+              <h4 class="text-black text-xl md:text-lg capitalize md:uppercase righteous-regular tracking-[0.15em] flex justify-center">The feature courses are we invented our teaching part</h4>
+              </div>
+
+              <div class="course-grid mx-auto max-w-7xl grid grid-rows-2 grid-cols-3">
+              <div class="mx-auto grid-rows-4 max-w-[400px] shadow-sm overflow-hidden rounded-2xl mt-10 ml-4 mr-4">
+                <div><img src="images/course1.png" class="w-full h-48 object-cover"></div>
+                <div class="flex flex-row-2 justify-between saira-regular text-xs px-5 py-7">
+                <div class="flex justify-left text-[#4E596B]">1,957 Students</div>
+                <div class="flex items-left justify-right text-[#4E596B]">01h 59m</div>
+                </div>
+                <div class="saira-semibold text-[#324361] text-xl px-5">Motion Graphics: Create a Nice Typography Animation</div>
+                <div class="flex flex-row-2 justify-between px-6 pt-10 pb-5 saira-semibold">
+                <div class="text-[#4E596B]">Rs.499</div>
+                <div class="w-5"><img src="icons/box_cart.png"></div>
+                </div>
+                </div>
+                
+              <div class="mx-auto grid-rows-4 max-w-[400px] shadow-sm overflow-hidden rounded-2xl mt-10 ml-4 mr-4">
+                <div><img src="images/course2.png" class="w-full h-48 object-cover"></div>
+                <div class="flex flex-row-2 justify-between saira-regular text-xs px-5 py-7">
+                <div class="flex justify-left text-[#4E596B]">9,575 Students</div>
+                <div class="flex items-left justify-right text-[#4E596B]">01h 59m</div>
+                </div>
+                <div class="saira-semibold text-[#324361] text-xl px-5">Advance PHP knowledge with JS to make smart web</div>
+                <div class="flex flex-row-2 justify-between px-6 pt-10 pb-5 saira-semibold">
+                <div class="text-[#4E596B]">Rs.499</div>
+                <div class="w-5"><img src="icons/box_cart.png"></div>
+                </div>
+                </div>
+                
+              <div class="mx-auto grid-rows-4 max-w-[400px] shadow-sm overflow-hidden rounded-2xl mt-10 ml-4 mr-4">
+                <div><img src="images/course3.png" class="w-full h-48 object-cover"></div>
+                <div class="flex flex-row-2 justify-between saira-regular text-xs px-5 py-7">
+                <div class="flex justify-left text-[#4E596B]">2,957 Students</div>
+                <div class="flex items-left justify-right text-[#4E596B]">02h 49m</div>
+                </div>
+                <div class="saira-semibold text-[#324361] text-xl px-5">Education Software and PHP and JS System Script</div>
+                <div class="flex flex-row-2 justify-between px-6 pt-10 pb-5 saira-semibold">
+                <div class="text-[#4E596B]">Rs.499</div>
+                <div class="w-5"><img src="icons/box_cart.png"></div>
+                </div>
+                </div>
+                
+              <div class="mx-auto grid-rows-4 max-w-[400px] shadow-sm overflow-hidden rounded-2xl mt-10 ml-4 mr-4">
+                <div><img src="images/course4.png" class="w-full h-48 object-cover"></div>
+                <div class="flex flex-row-2 justify-between saira-regular text-xs px-5 py-7">
+                <div class="flex justify-left text-[#4E596B]">5,457 Students</div>
+                <div class="flex items-left justify-right text-[#4E596B]">01h 49m</div>
+                </div>
+                <div class="saira-semibold text-[#324361] text-xl px-5">The Complete Financial Analyst Training & Investing</div>
+                <div class="flex flex-row-2 justify-between px-6 pt-10 pb-5 saira-semibold">
+                <div class="text-[#4E596B]">Rs.499</div>
+                <div class="w-5"><img src="icons/box_cart.png"></div>
+                </div>
+                </div>
+                
+              <div class="mx-auto grid-rows-4 max-w-[400px] shadow-sm overflow-hidden rounded-2xl mt-10 ml-4 mr-4">
+                <div><img src="images/course5.png" class="w-full h-48 object-cover"></div>
+                <div class="flex flex-row-2 justify-between saira-regular text-xs px-5 py-7">
+                <div class="flex justify-left text-[#4E596B]">595 Students</div>
+                <div class="flex items-left justify-right text-[#4E596B]">01h 49m</div>
+                </div>
+                <div class="saira-semibold text-[#324361] text-xl px-5">Marketing 2023: Complete Guide To Instagram Growth</div>
+                <div class="flex flex-row-2 justify-between px-6 pt-10 pb-5 saira-semibold">
+                <div class="text-[#4E596B]">Rs.499</div>
+                <div class="w-5"><img src="icons/box_cart.png"></div>
+                </div>
+                </div>
+                
+              <div class="mx-auto grid-rows-4 max-w-[400px] shadow-sm overflow-hidden rounded-2xl mt-10 ml-4 mr-4">
+                <div><img src="images/course6.png" class="w-full h-48 object-cover"></div>
+                <div class="flex flex-row-2 justify-between saira-regular text-xs px-5 py-7">
+                <div class="flex justify-left text-[#4E596B]">458 Students</div>
+                <div class="flex items-left justify-right text-[#4E596B]">03h 00m</div>
+                </div>
+                <div class="saira-semibold text-[#324361] text-xl px-5">Learn 3D Modelling and Design for Beginners</div>
+                <div class="flex flex-row-2 justify-between px-6 pt-10 pb-5 saira-semibold">
+                <div class="text-[#4E596B]">Rs.499</div>
+                <div class="w-5"><img src="icons/box_cart.png"></div>
+                </div>
+                </div>
+
+              </div>
+
+              <div class="mx-auto max-w-7xl py-10 flex items-center justify-center">
+              <button
+                class="rounded-xl bg-linear-to-r from-blue-900 to-violet-500 text-white shadow/40 shadow-black/20 hover:bg-white/90 px-6 py-3 m-10 cursor-pointer righteous-regular">Explore Courses</button>
+              </div>
+
+            </div>
+
+            <div class="mx-auto py-10 bg-linear-to-r from-[#739FE8] to-[#4F18CA]">
+              
+              <div class="mx-auto max-w-7xl grid grid-rows-2 gap-4 py-20">                
+              <h2 class="mx-auto text-white text-4xl righteous-regular flex justify-center items-center">Why <span class="text-[#0E38CD] px-3"> learn</span> with our courses?</h2>
+              <h4 class="mx-auto text-white text-center text-xl saira-light flex justify-center items-center">We are providing the best courses and top classes. And<br> extraodinery placement training.....</h4>
+              </div>
+              
+              <div class="relative top-30 right-30">
+              <img src="icons/arch_1.png" class="absolute left-0 bottom-0 rotate-90">
+              <img src="icons/arch_2.png" class="absolute left-0 bottom-2 rotate-90">
+              <img src="icons/arch_3.png"class="absolute left-0 bottom-5 rotate-90">
+              </div>
+              
+           <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16 righteous-regular pb-20">
+            <div class="text-center max-w-xs">
+            <div class="flex justify-center">
+              <img src="icons/learn.png" class="h-16 w-16">
+            </div>
+            <h3 class="text-xl py-5">01. Learn</h3>
+            <p class="mt-2 text-sm max-w-[230px]">Learn continually. There is always "one more thing" to learn.</p>
+          </div>
+
+          <div class="justify-self-center md:block sm:hidden"><img src="icons/dotted_vborder.png"></div>
+
+          <div class="text-center max-w-xs">
+            <div class="flex justify-center">
+              <img src="icons/graduate.png" class="h-16 w-16">
+            </div>
+            <h3 class="text-xl py-5">02. Graduate</h3>
+            <p class="mt-2 text-sm max-w-[230px]">Be bold, be courageous, be your best.</p>
+          </div>
+
+          <div class="justify-self-center md:block sm:hidden"><img src="icons/dotted_vborder.png"></div>
+          
+          <div class="text-center max-w-xs">
+            <div class="flex justify-center">
+              <img src="icons/work.png" class="h-16 w-16">
+            </div>
+            <h3 class="text-xl py-5">03. Work</h3>
+            <p class="mt-2 text-sm max-w-[250px]">Great companies are built in the office, with hard work put in by team.</p>
+          </div>
+              </div>
+
+            </div>
+              
+            <div class="mx-auto py-10 bg-linear-180 from-[#FFFFFF] to-[#D9ECFF]">
+              
+              <div class="container mx-auto max-w-7xl grid grid-rows-2 gap-2 py-10 righteous-regular">                
+              <h2 class="mx-auto text-black text-4xl righteous-regular flex justify-center items-center">Top <span class="text-[#0E38CD] px-3">  Categories</span></h2>
+              <h4 class="mx-auto text-[#4E596B] text-center text-xl righteous-regular flex justify-center items-center">100+ unique online course list designs</h4>
+              </div>
+
+              <div class="mx-auto max-w-7xl category-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 righteous-regular gap-4 pt-10 pb-20">
+              <div class="grid grid-rows-auto righteous-regular bg-white rounded-2xl border-2 border-[#EEE]">
+                <div class="justify-self-center py-8"><img src="images/digital_marketing.png" class="max-w-[90px]"></div>
+                <div class="text-xl text-[#324361] justify-self-center text-center max-w-[130px]">Digtal Marketing</div>
+                <div class="text-sm text-[#4F547B] justify-self-center text-center py-10">25 Courses</div>
+              </div>
+              
+              <div class="grid grid-rows-auto righteous-regular bg-white rounded-2xl border-1 border-[#DDD]">
+                <div class="justify-self-center py-8"><img src="images/web_develop.png" class="max-w-[90px]"></div>
+                <div class="text-xl text-[#324361] justify-self-center text-center max-w-[130px]">Web Development</div>
+                <div class="text-sm text-[#4F547B] justify-self-center text-center py-10">16 Courses</div>
+              </div>
+              
+              <div class="grid grid-rows-auto righteous-regular bg-white rounded-2xl border-1 border-[#DDD]">
+                <div class="justify-self-center py-8"><img src="images/art_human.png" class="max-w-[90px]"></div>
+                <div class="text-xl text-[#324361] justify-self-center text-center max-w-[130px]">Art & Humanities</div>
+                <div class="text-sm text-[#4F547B] justify-self-center text-center py-10">76 Courses</div>
+              </div>
+              
+              <div class="grid grid-rows-auto righteous-regular bg-white rounded-2xl border-1 border-[#DDD]">
+                <div class="justify-self-center py-8"><img src="images/personal_develop.png" class="max-w-[90px]"></div>
+                <div class="text-xl text-[#324361] justify-self-center text-center max-w-[130px]">Personal Development</div>
+                <div class="text-sm text-[#4F547B] justify-self-center text-center py-10">25 Courses</div>
+              </div>
+              
+              <div class="grid grid-rows-auto righteous-regular bg-white rounded-2xl border-1 border-[#DDD]">
+                <div class="justify-self-center py-8"><img src="images/it_software.png" class="max-w-[90px]"></div>
+                <div class="text-xl text-[#324361] justify-self-center text-center max-w-[130px]">IT and Software</div>
+                <div class="text-sm text-[#4F547B] justify-self-center text-center py-10">110 Courses</div>
+              </div>
+              
+              <div class="grid grid-rows-auto righteous-regular bg-white rounded-2xl border-1 border-[#DDD]">
+                <div class="justify-self-center py-8"><img src="images/graphic_design.png" class="max-w-[90px]"></div>
+                <div class="text-xl text-[#324361] justify-self-center text-center max-w-[130px]">Graphic Design</div>
+                <div class="text-sm text-[#4F547B] justify-self-center text-center py-10">85 Courses</div>
+              </div>
+
+              </div>
+
+            </div>
+            
+            <div class="mx-auto py-20 bg-white pb-20">
+              
+              <div class="mx-auto relative max-w-5xl w-full py-10 righteous-regular"> 
+
+              <div class="mx-auto relative max-w-5xl w-full bg-gradient-to-tr from-blue-300 via-purple-500 to-pink-400 rounded-2xl p-10 text-center text-white overflow-hidden">
+              <img src="icons/sub_head1.png" class="w-[50px] rounded-full absolute top-15 left-10">
+              <img src="icons/sub_head2.png" class="w-[50px] rounded-full absolute top-40 left-35">
+              <img src="icons/sub_head3.png" class="w-[50px] rounded-full absolute bottom-15 left-15">
+              <img src="icons/sub_head4.png" class="w-[50px] rounded-full absolute top-15 right-15">
+              <img src="icons/sub_head5.png" class="w-[50px] rounded-full absolute top-45 right-35">
+              <img src="icons/sub_head6.png" class="w-[50px] rounded-full absolute bottom-15 right-10">
+
+              <div class="relative z-10 my-10">
+              <h2 class="text-4xl sm:text-4xl">Subscribe For Get Update <br> Every New Courses</h2>
+              <p class="my-6 text-sm sm:text-base text-white/70">20k+ students daily learn with Eduvi. Subscribe for new courses.</p>
+              
+              <form class="my-10 flex justify-center max-w-xl mx-auto">
+              <input type="email" placeholder="enter your email" class="w-2/3 px-5 py-4 rounded-l-xl focus:outline-none text-white placeholder-white text-sm bg-white/20">
+              <button type="submit" class="w-1/5 bg-[#0E38CD] hover:bg-blue-800 px-4 py-3 rounded-r-xl text-white text-sm">Subscribe</button>
+              </form>
+              </div>
+              
+              <div class="absolute top-4 right-1/2 opacity-60"><img src="icons/polygon3.png"></div>
+
+              </div>
+              
+              </div>
+
+              <div class="relative bottom-20 left-50"><img src="icons/polygon2.png"></div>
+              <div class="absolute bottom-360 right-40"><img src="icons/polygon1.png"></div>
+
+            </div>
+             
+            <div class="mx-auto relative py-5 bg-white">
+
+              <div class="mx-auto relative max-w-5xl w-full">
+
+              <div class="mx-auto relative max-w-4xl my-10">
+              <img src="images/video_thumb.png">
+              <img src="icons/play_button.png" class="absolute top-1/3 left-3/7 w-40">
+              </div>
+
+              </div>
+
+              <div class="absolute bottom-13 right-53 z-10 xl:block sm:hidden"><img src="images/banner_right.png" class="w-60"></div>
+
+            </div>            
+              
+            <div class="testimonial-cards mx-auto py-10 bg-linear-180 from-[#FFFFFF] to-[#D9ECFF]">
+              
+              <div class="mx-auto max-w-7xl grid grid-rows-2 gap-2 pt-10 pb-30 righteous-regular">                
+              <h2 class="mx-auto text-black text-4xl righteous-regular flex justify-center items-center"><span class="text-[#0E38CD] px-3">  Testimonials</span></h2>
+              <h4 class="mx-auto text-[#4E596B] text-center text-xl righteous-regular flex justify-center items-center pb-10">What our students say about us</h4>
+              <img src="icons/half_slice.png" class="absolute w-20">
+              </div>
+
+              <div class="mx-auto relative max-w-7xl grid grid-cols-3 pt-10 pb-40 righteous-regular gap-4">
+
+              <div class="relative mx-auto grid-rows-auto righteous-regular bg-white shadow-md/25 left-10">
+                <div class="mx-auto absolute bottom-[65%] left-[43%] py-8"><img src="icons/testi_head.png" class="max-w-[50px]"></div>
+                <div class="text-xs/6 text-[#7E7EAA] max-w-[450px] pt-10 pb-0 px-8">Such an amazing traniner and easily understand the entire syllabus, and the guidence will be super and good to the way of explaning.</div>
+                <div class="py-5 px-8"><img src="icons/star_rating.png" class="max-w-[100px]"></div>
+              </div>
+              <div class="relative mx-auto grid-rows-auto righteous-regular bg-white shadow-md/25 bottom-10 z-10">
+                <div class="mx-auto absolute bottom-[65%] left-[43%] py-8"><img src="icons/testi_head.png" class="max-w-[50px]"></div>
+                <div class="text-xs/6 text-[#7E7EAA] max-w-[450px] pt-10 pb-0 px-8">Such an amazing traniner and easily understand the entire syllabus, and the guidence will be super and good to the way of explaning.</div>
+                <div class="py-5 px-8"><img src="icons/star_rating.png" class="max-w-[100px]"></div>
+              </div>
+              <div class="relative mx-auto grid-rows-auto righteous-regular bg-white shadow-md/25 right-10">
+                <div class="mx-auto absolute bottom-[65%] left-[43%] py-8"><img src="icons/testi_head.png" class="max-w-[50px]"></div>
+                <div class="text-xs/6 text-[#7E7EAA] max-w-[450px] pt-10 pb-0 px-8">Such an amazing traniner and easily understand the entire syllabus, and the guidence will be super and good to the way of explaning.</div>
+                <div class="py-5 px-8"><img src="icons/star_rating.png" class="max-w-[100px]"></div>
+              </div>        
+
+              </div>
+              
+              <div class="absolute right-10 bottom-10 flex flex-row-auto"><img src="icons/left_arrow.png"><img src="icons/right_arrow.png"></div> 
+
+            </div>
+
+        </main>
+
+      <footer class="bg-linear-to-r from-[#931BBD] to-[#477AE3]">
+
+        <div class="mx-auto max-w-7xl grid grid-flow-col pt-10 pb-5 righteous-regular">
+
+          <div class="justify-self-left">
+          <h3 class="text-xl text-[#0A033C] px-5 pt-1">Connect</h3>
+          <img class="mix-blend-multiply pt-5" src="images/askmeidentity_logo2.png"/>
+          <p class="text-xs text-black/50">Sri Jagannath Nivas,8-1-164/345/A/1, <br> Pragati Colony, Mailardevpally, Nawab <br> Saheb Kunta, Hyd, 500005</p>
+        </div>
+        <div class="text-black justify-self-end">
+          <ul class="list-none">
+          <li class="text-2xl text-[#0A033C] py-1">Classes</li>
+          <li class="py-1"><a href="#">Classroom courses</a></li>
+          <li class="py-1"><a href="#">Virtual classroom courses</a></li>
+          <li class="py-1"><a href="#">E-learning courses</a></li>
+          <li class="py-1"><a href="#">Video Courses</a></li>
+          <li class="py-1"><a href="#">Offline Courses</a></li>
+          </ul>
+        </div>
+
+        <div class="text-black justify-self-end">
+          <ul class="list-none">
+          <li class="text-2xl text-[#0A033C] py-1">Community</li>
+          <li class="py-1"><a href="#">Learners</a></li>
+          <li class="py-1"><a href="#">Partners</a></li>
+          <li class="py-1"><a href="#">Developers</a></li>
+          <li class="py-1"><a href="#">Transactions</a></li>
+          <li class="py-1"><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="text-black justify-self-end">
+          <ul class="list-none">
+          <li class="text-2xl text-[#0A033C] py-1">Quick links</li>
+          <li class="py-1"><a href="#">Home</a></li>
+          <li class="py-1"><a href="#">Professional Education</a></li>
+          <li class="py-1"><a href="#">Courses</a></li>
+          <li class="py-1"><a href="#">Admissions</a></li>
+          <li class="py-1"><a href="#">Testimonial</a></li>
+          <li class="py-1"><a href="#">Programs</a></li>
+          </ul>
+        </div>
+
+        <div class="text-black justify-self-end">
+          <ul class="list-none">
+          <li class="text-2xl text-[#0A033C] py-1">More</li>
+          <li class="py-2"><a href="#">Press</a></li>
+          <li class="py-2"><a href="#">Investors</a></li>
+          <li class="py-2"><a href="#">Terms</a></li>
+          <li class="py-2"><a href="#">Privacy</a></li>
+          <li class="py-2"><a href="#">Help</a></li>
+          <li class="py-2"><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+
+        </div>
+
+      </footer>
+
+    <div class="bg-linear-to-r from-[#7d43c1] to-[#4667d3]">
+
+      <div class="mx-auto max-w-7xl py-5">
+
+        <div class="flex gap-6 justify-center">
+        <img class="h-13 w-13" src="icons/instagram.png"/> 
+        <img class="h-13 w-13" src="icons/whatsapp.png"/> 
+        <img class="h-13 w-13" src="icons/twitter.png"/> 
+        <img class="h-13 w-13" src="icons/linkedin.png"/> 
+        <img class="h-13 w-13" src="icons/youtube.png"/> 
+      </div>
+
+      </div>
+
+    </div>
+
+    <div class="bg-linear-to-b from-[#335ee0] to-[#929dde] py-1">
+
+      <div class="mx-auto max-w-7xl righteous-regular">
+        <div class="text-xs text-center">Copyright @ 2023 askmeidentity. All Rights Reserved</div>
+      </div>
+
+    </div>
+
+    <script>
+      // Mobile menu toggle
+      document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const nav = document.getElementById('main-nav');
+        nav.classList.toggle('hidden');
+        nav.classList.toggle('flex');
+        nav.classList.toggle('flex-col');
+      });
+    </script>
+
+  </body>
+</html>
